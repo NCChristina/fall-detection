@@ -1,0 +1,9 @@
+yolov5_dir: "../yolov5"
+data_yaml_path: "config/yolo_data.yaml"
+weights: ""
+img_size: 640
+epochs: 50
+batch_size: 16
+device: "0"             # "cpu" or GPU index like "0"
+project_name: "fall_det"
+single_cls: true

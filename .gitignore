@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+data/
+models/
+runs/
+outputs/
+.DS_Store
+.vscode/
+.streamlit/
+*.pt
+*.onnx
